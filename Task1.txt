@@ -1,0 +1,1 @@
+We use git commit because everything we learn and execute about our work is safely saved here.
